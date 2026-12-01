@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather App</title>
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <div class="bg-panels" aria-hidden="true">
+    <div class="panel"></div>
+    <div class="panel"></div>
+    <div class="panel"></div>
+    <div class="panel"></div>
+    <div class="panel"></div>
+  </div>
+
+  <main class="card">
+    <div class="header">
+      <i class="fa-solid fa-cloud-sun"></i>
+      <h1>Weather App</h1>
+    </div>
+
+    <form id="weather-form" class="form-group">
+      <input
+        type="text"
+        id="country-input"
+        placeholder="Enter country name"
+        autocomplete="off"
+        required
+      />
+      <button type="submit" id="submit-btn">Get Weather</button>
+    </form>
+
+    <div id="error-box" class="error-msg"></div>
+
+    <section id="results" class="results">
+      <div class="info-box">
+        <i class="fa-solid fa-location-dot"></i>
+        <span><strong>Country:</strong> <span id="res-country">-</span></span>
+      </div>
+      <div class="info-box">
+        <i class="fa-solid fa-globe"></i>
+        <span><strong>Latitude:</strong> <span id="res-lat">-</span></span>
+      </div>
+      <div class="info-box">
+        <i class="fa-solid fa-globe"></i>
+        <span><strong>Longitude:</strong> <span id="res-lon">-</span></span>
+      </div>
+      <div class="info-box">
+        <i class="fa-solid fa-temperature-half"></i>
+        <span><strong>Temperature:</strong> <span id="res-temp">-</span></span>
+      </div>
+    </section>
+  </main>
+
+  <script src="./js/script.js"></script>
+</body>
+</html>
